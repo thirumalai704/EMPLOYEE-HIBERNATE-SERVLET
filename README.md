@@ -49,3 +49,49 @@ EMPLOYEE-TASK
 │
 └── README.md
 ```
+
+---
+
+## 🧠 Architecture
+
+- **Controller Layer**
+  - Handles HTTP requests and responses
+  - Acts as a bridge between UI and business logic
+
+- **DAO Layer**
+  - Contains database-related operations
+  - Responsible for CRUD operations
+
+- **Entity Layer**
+  - Represents database tables
+  - Uses Java classes for data mapping
+
+---
+
+## 🛠️ Technologies Used
+
+- Java
+- Servlets
+- JDBC / Hibernate (DAO pattern)
+- Eclipse IDE
+- Git & GitHub
+- Apache Tomcat (or any servlet container)
+
+---
+
+## 🚀 How to Run the Project
+
+1. Clone the repository
+   ```bash
+   git clone https://github.com/thirumala704/EMPLOYEE-HIBERNATE-SERVLET.git
+2. Import the project into Eclipse
+
+File → Import → Existing Maven / Dynamic Web Project
+
+3. Configure:
+
+Database connection --postgresql
+
+Server (Tomcat)
+
+4. Run the project on the server
